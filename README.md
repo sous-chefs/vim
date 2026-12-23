@@ -23,6 +23,8 @@ Installs or compiles/installs vim.
 
 ## Resources
 
+- [vim_config](documentation/vim_config.md) manages a complete vimrc file.
+
 - [vim_package](documentation/vim_package.md): install or remove distribution packages and optional extras.
 - [vim_source](documentation/vim_source.md): build upstream Vim at its default `/usr/local` prefix, with safe manifest-based removal.
 

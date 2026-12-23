@@ -21,3 +21,9 @@ end
 ```
 
 Pass the same packages and extras when removing a customised installation.
+
+A single package name also works for either list. Duplicate packages are
+managed once. Use `versions` to pin individual package names on install,
+and `options` to pass package manager arguments. Use `:upgrade` to request
+the latest versions instead. Set `retain_extras true` to leave extras
+installed on removal.

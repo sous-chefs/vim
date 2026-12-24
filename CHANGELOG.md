@@ -2,6 +2,13 @@
 
 This file is used to list changes made in each version of the vim cookbook.
 
+## [4.1.0](https://github.com/sous-chefs/vim/compare/v4.0.0...v4.1.0) (2026-12-23)
+
+
+### Features
+
+* manage vimrc settings and editor package lifecycles ([#84](https://github.com/sous-chefs/vim/issues/84)) ([6a84d23](https://github.com/sous-chefs/vim/commit/6a84d2385755fb038c1c37845ad70227ac1ab7cd))
+
 ## [4.0.0](https://github.com/sous-chefs/vim/compare/v3.0.3...v4.0.0) (2026-11-12)
 
 
